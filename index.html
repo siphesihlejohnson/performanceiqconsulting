@@ -322,6 +322,17 @@
   footer .mono { font-family: var(--piq-mono); font-size: 12px; color: var(--ink-300); }
   footer a { color: var(--ink-500); text-decoration: none; font-family: var(--piq-mono); font-size: 12px; }
   @media (max-width: 600px) { footer .frow { flex-direction: column; align-items: flex-start; gap: 12px; } }
+  footer .work { padding-bottom: 40px; margin-bottom: 36px; border-bottom: 1px solid var(--line); }
+  footer .work .eyebrow { display: block; margin-bottom: 20px; }
+  footer .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  footer .work a.proj { display: block; border: 1px solid var(--line-2); border-radius: var(--r-lg); padding: 24px 26px; background: var(--paper); transition: border-color .15s; }
+  footer .work a.proj:hover { border-color: var(--violet); }
+  footer .work .proj .pn { font-family: var(--piq-display); font-size: 19px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em; }
+  footer .work .proj .pn .arr { color: var(--violet); margin-left: 4px; }
+  footer .work .proj .scope { font-family: var(--piq-mono); font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--violet); margin-top: 6px; }
+  footer .work .proj .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+  footer .work .proj .tags span { font-family: var(--piq-mono); font-size: 11px; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ink-500); border: 1px solid var(--line-2); border-radius: 6px; padding: 4px 9px; }
+  @media (max-width: 720px) { footer .work-grid { grid-template-columns: 1fr; } footer .work a.proj { padding: 20px; } }
 </style>
 </head>
 <body>
@@ -414,6 +425,21 @@
 </main>
 
 <footer>
+  <div class="wrap work" aria-label="Selected work">
+    <span class="eyebrow">Selected work</span>
+    <div class="work-grid">
+      <a class="proj" href="https://paidnow.live/" target="_blank" rel="noopener">
+        <div class="pn">paidnow.live<span class="arr" aria-hidden="true">↗</span></div>
+        <div class="scope">Full-suite delivery</div>
+        <div class="tags"><span>Website &amp; Platform</span><span>Quality Engineering</span><span>Test Automation</span><span>Cybersecurity</span><span>Infrastructure</span><span>Domains &amp; Email</span><span>Marketing</span></div>
+      </a>
+      <a class="proj" href="https://www.clean-admin.com/" target="_blank" rel="noopener">
+        <div class="pn">clean-admin.com<span class="arr" aria-hidden="true">↗</span></div>
+        <div class="scope">Infrastructure, web &amp; operations</div>
+        <div class="tags"><span>Infrastructure</span><span>Website</span><span>Google Workspace</span><span>Domain Management</span><span>Email Aliases</span><span>Marketing</span><span>HubSpot Setup &amp; Maintenance</span></div>
+      </a>
+    </div>
+  </div>
   <div class="wrap frow">
     <div class="logo" style="font-size:17px">Performance<span class="iq"> IQ</span></div>
     <span class="mono">Quality, measured. · &copy; 2026 Performance IQ</span>
